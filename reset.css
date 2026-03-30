@@ -35,6 +35,10 @@ body {
   min-height: 100vh;
   line-height: 1.5;
   font-size: 1.6rem;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 /* Set shorter line heights on headings and interactive elements */
